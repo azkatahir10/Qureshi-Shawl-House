@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qureshi Shawl House — The Name of Trust</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Qureshi Shawl House Home">
+        <img
+          src="logo.jpeg"
+          alt="Qureshi Shawl House Q S H Logo"
+          class="header-logo"
+        />
+        <span class="brand-text">
+          <span class="brand-name">Qureshi Shawl House</span>
+          <span class="brand-tagline">The Name of Trust</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-expanded="false"
+        aria-controls="mainNav"
+        aria-label="Toggle navigation menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" id="mainNav" aria-label="Primary Navigation">
+        <a href="#collection">Collection</a>
+        <a href="#heritage">Heritage</a>
+        <a href="#contact">Contact &amp; Location</a>
+        <a
+          href="https://wa.me/923004272050?text=Assalam-o-Alaikum%20Qureshi%20Shawl%20House%2C%20I%20would%20like%20to%20inquire%20about%20your%20shawls."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="nav-whatsapp"
+        >
+          WhatsApp
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with JPEG Logo -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Azam Cloth Market, Lahore</p>
+          <h1>Qureshi Shawl House</h1>
+          <p class="hero-motto">The Name of Trust</p>
+          <p class="hero-summary">
+            Purveyors of authentic Kashmiri, Pashmina, Jamawar, Plain, and fine
+            traditional shawls—crafted for warmth, grace, and enduring heritage.
+          </p>
+          <div class="hero-actions">
+            <a href="#collection" class="btn btn-primary">Explore Shawls</a>
+            <a
+              href="https://wa.me/923004272050?text=Assalam-o-Alaikum%20Mubashar%20Hafeez%20Qureshi%2C%20I%20would%20like%20to%20inquire%20about%20your%20shawl%20collection."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp"
+            >
+              Chat on WhatsApp
+            </a>
+          </div>
+        </div>
+
+        <div class="emblem-card" aria-label="Qureshi Shawl House Logo">
+          <div class="logo-frame">
+            <img
+              src="logo.jpeg"
+              alt="Qureshi Shawl House Q S H Monogram Logo"
+              class="hero-logo-img"
+            />
+          </div>
+          <p class="emblem-caption">Qureshi Shawl House &bull; Est. Lahore</p>
+        </div>
+      </div>
+
+      <!-- Signature Maroon Divider Ribbon -->
+      <div class="maroon-ribbon" aria-hidden="true">
+        <span>Deals in Kashmiri, Pashmina, Jamawar, Plain &amp; all kinds of Shawls</span>
+      </div>
+    </section>
+
+    <!-- Shawl Specialties Section -->
+    <section class="section" id="collection">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Our Specialties</p>
+          <h2>Fine Shawls for Every Occasion</h2>
+          <p>
+            Filter our signature shawl categories or send an instant WhatsApp
+            inquiry for current designs, wholesale rates, and retail orders.
+          </p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter shawl categories">
+          <button type="button" class="filter-btn is-active" data-filter="all" role="tab" aria-selected="true">
+            All Shawls
+          </button>
+          <button type="button" class="filter-btn" data-filter="heritage" role="tab" aria-selected="false">
+            Kashmiri &amp; Pashmina
+          </button>
+          <button type="button" class="filter-btn" data-filter="festive" role="tab" aria-selected="false">
+            Jamawar &amp; Festive
+          </button>
+          <button type="button" class="filter-btn" data-filter="classic" role="tab" aria-selected="false">
+            Plain &amp; Everyday
+          </button>
+        </div>
+
+        <div class="shawl-grid" id="shawlGrid">
+          <article class="shawl-card" data-category="heritage">
+            <div>
+              <span class="card-tag">Heritage Weave</span>
+              <h3>Kashmiri Shawls</h3>
+              <p>
+                Celebrated for timeless artistry, rich textures, and traditional
+                craftsmanship suited for formal wear and gifting.
+              </p>
+            </div>
+            <div class="card-actions">
+              <a
+                href="https://wa.me/923004272050?text=Assalam-o-Alaikum%20Qureshi%20Shawl%20House%2C%20please%20share%20details%20about%20Kashmiri%20Shawls."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-wa-link"
+              >
+                Ask on WhatsApp &rarr;
+              </a>
+              <a href="#contact" class="card-link" data-inquiry="Kashmiri Shawls">Inquiry Form</a>
+            </div>
+          </article>
+
+          <article class="shawl-card" data-category="heritage">
+            <div>
+              <span class="card-tag">Fine &amp; Soft</span>
+              <h3>Pashmina Shawls</h3>
+              <p>
+                Supple, lightweight, and remarkably warm—ideal for refined draping
+                across crisp mornings and winter evenings.
+              </p>
+            </div>
+            <div class="card-actions">
+              <a
+                href="https://wa.me/923004272050?text=Assalam-o-Alaikum%20Qureshi%20Shawl%20House%2C%20please%20share%20details%20about%20Pashmina%20Shawls."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-wa-link"
+              >
+                Ask on WhatsApp &rarr;
+              </a>
+              <a href="#contact" class="card-link" data-inquiry="Pashmina Shawls">Inquiry Form</a>
+            </div>
+          </article>
+
+          <article class="shawl-card" data-category="festive">
+            <div>
+              <span class="card-tag">Ornate Pattern</span>
+              <h3>Jamawar Shawls</h3>
+              <p>
+                Richly patterned weaves featuring intricate motifs, prized for
+                weddings, celebrations, and ceremonial occasions.
+              </p>
+            </div>
+            <div class="card-actions">
+              <a
+                href="https://wa.me/923004272050?text=Assalam-o-Alaikum%20Qureshi%20Shawl%20House%2C%20please%20share%20details%20about%20Jamawar%20Shawls."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-wa-link"
+              >
+                Ask on WhatsApp &rarr;
+              </a>
+              <a href="#contact" class="card-link" data-inquiry="Jamawar Shawls">Inquiry Form</a>
+            </div>
+          </article>
+
+          <article class="shawl-card" data-category="classic">
+            <div>
+              <span class="card-tag">Timeless Minimal</span>
+              <h3>Plain Shawls</h3>
+              <p>
+                Clean, versatile solid tones offering effortless pairing with both
+                traditional attire and modern ensembles.
+              </p>
+            </div>
+            <div class="card-actions">
+              <a
+                href="https://wa.me/923004272050?text=Assalam-o-Alaikum%20Qureshi%20Shawl%20House%2C%20please%20share%20details%20about%20Plain%20Shawls."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-wa-link"
+              >
+                Ask on WhatsApp &rarr;
+              </a>
+              <a href="#contact" class="card-link" data-inquiry="Plain Shawls">Inquiry Form</a>
+            </div>
+          </article>
+
+          <article class="shawl-card" data-category="festive classic">
+            <div>
+              <span class="card-tag">Complete Range</span>
+              <h3>All Kinds of Shawls</h3>
+              <p>
+                A broad assortment of seasonal weaves, borders, and finishes for
+                individual buyers, families, and trade customers.
+              </p>
+            </div>
+            <div class="card-actions">
+              <a
+                href="https://wa.me/923004272050?text=Assalam-o-Alaikum%20Qureshi%20Shawl%20House%2C%20please%20share%20your%20full%20shawl%20catalog."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="card-wa-link"
+              >
+                Ask on WhatsApp &rarr;
+              </a>
+              <a href="#contact" class="card-link" data-inquiry="All Kinds of Shawls">Inquiry Form</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Heritage / Trust Section -->
+    <section class="section heritage-section" id="heritage">
+      <div class="container heritage-box">
+        <div>
+          <p class="eyebrow">Built on Reliability</p>
+          <h2>Why Customers Call Us &ldquo;The Name of Trust&rdquo;</h2>
+          <p>
+            Located in the heart of Lahore&rsquo;s textile hub at Akbar Block, Azam
+            Cloth Market, Qureshi Shawl House stands behind consistent quality,
+            honest guidance, and dependable service.
+          </p>
+        </div>
+        <ul class="trust-points">
+          <li><strong>Authentic Selection:</strong> Kashmiri, Pashmina, Jamawar, Plain, and specialty shawls.</li>
+          <li><strong>Direct Personal Service:</strong> Connect directly with Mubashar Hafeez Qureshi via call or WhatsApp.</li>
+          <li><strong>Central Market Access:</strong> Easy to visit at 24/A, Akbar Block, Azam Cloth Market, Lahore.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Get in Touch</p>
+          <h2>Visit or Contact Qureshi Shawl House</h2>
+          <p>
+            Message us on WhatsApp, call directly, or send an inquiry below for
+            availability, photos, and pricing.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <div class="contact-details">
+            <div class="detail-item">
+              <span class="detail-label">Proprietor / Contact</span>
+              <p class="detail-value">Mubashar Hafeez Qureshi</p>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-label">Shop Address</span>
+              <p class="detail-value">24/A, Akbar Block, Azam Cloth Market, Lahore.</p>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-label">Mobile &amp; WhatsApp Numbers</span>
+              <div class="phone-row">
+                <a href="tel:+923004272050" class="detail-link">0300-4272050</a>
+                <div class="row-actions">
+                  <a
+                    href="https://wa.me/923004272050?text=Assalam-o-Alaikum%20Mubashar%20Hafeez%20Qureshi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mini-wa-btn"
+                  >
+                    WhatsApp
+                  </a>
+                  <button type="button" class="copy-btn" data-copy="0300-4272050">Copy</button>
+                </div>
+              </div>
+
+              <div class="phone-row">
+                <a href="tel:+923205501063" class="detail-link">0320-5501063</a>
+                <div class="row-actions">
+                  <a
+                    href="https://wa.me/923205501063?text=Assalam-o-Alaikum%20Mubashar%20Hafeez%20Qureshi"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="mini-wa-btn"
+                  >
+                    WhatsApp
+                  </a>
+                  <button type="button" class="copy-btn" data-copy="0320-5501063">Copy</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="detail-item">
+              <span class="detail-label">Landline &amp; Email</span>
+              <div class="phone-row">
+                <a href="tel:+924237650610" class="detail-link">Tel: 042-37650610</a>
+                <button type="button" class="copy-btn" data-copy="042-37650610">Copy</button>
+              </div>
+              <div class="phone-row">
+                <a href="mailto:mubashar050@yahoo.com" class="detail-link">mubashar050@yahoo.com</a>
+                <button type="button" class="copy-btn" data-copy="mubashar050@yahoo.com">Copy</button>
+              </div>
+            </div>
+          </div>
+
+          <form class="inquiry-form" id="inquiryForm">
+            <h3>Send an Inquiry</h3>
+            <p class="form-note">
+              Fill in your details below and send directly via WhatsApp or Email.
+            </p>
+
+            <label for="senderName">Your Name</label>
+            <input type="text" id="senderName" name="senderName" placeholder="Enter your name" required />
+
+            <label for="senderPhone">Your Phone or Email</label>
+            <input type="text" id="senderPhone" name="senderPhone" placeholder="e.g. 03XX-XXXXXXX or email" required />
+
+            <label for="shawlType">Shawl Interest</label>
+            <select id="shawlType" name="shawlType">
+              <option value="Kashmiri Shawls">Kashmiri Shawls</option>
+              <option value="Pashmina Shawls">Pashmina Shawls</option>
+              <option value="Jamawar Shawls">Jamawar Shawls</option>
+              <option value="Plain Shawls">Plain Shawls</option>
+              <option value="All Kinds of Shawls">All Kinds of Shawls</option>
+            </select>
+
+            <label for="whatsappLine">Preferred WhatsApp Number</label>
+            <select id="whatsappLine" name="whatsappLine">
+              <option value="923004272050">0300-4272050 (Primary)</option>
+              <option value="923205501063">0320-5501063 (Secondary)</option>
+            </select>
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="3"
+              placeholder="Share details on colors, patterns, quantity, or occasion..."
+              required
+            ></textarea>
+
+            <div class="form-btn-group">
+              <button type="button" id="sendWhatsappBtn" class="btn btn-whatsapp">
+                Send via WhatsApp
+              </button>
+              <button type="submit" class="btn btn-primary">
+                Send via Email
+              </button>
+            </div>
+            <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating WhatsApp Quick-Chat Button -->
+  <a
+    href="https://wa.me/923004272050?text=Assalam-o-Alaikum%20Qureshi%20Shawl%20House%2C%20I%20would%20like%20to%20inquire%20about%20your%20shawls."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    aria-label="Chat with Qureshi Shawl House on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" width="24" height="24" fill="currentColor" aria-hidden="true">
+      <path d="M16.04 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.26.59 4.46 1.71 6.4L3.13 29l6.78-1.78a12.74 12.74 0 0 0 6.13 1.56h.01c7.06 0 12.8-5.74 12.8-12.8 0-3.42-1.33-6.64-3.75-9.05A12.71 12.71 0 0 0 16.04 3.2zm0 23.42h-.01a10.6 10.6 0 0 1-5.4-1.48l-.39-.23-4.02 1.05 1.07-3.92-.25-.4a10.58 10.58 0 0 1-1.63-5.64c0-5.86 4.77-10.63 10.64-10.63 2.84 0 5.51 1.11 7.51 3.12a10.55 10.55 0 0 1 3.11 7.52c0 5.86-4.77 10.61-10.63 10.61zm5.83-7.95c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.51-.16-.72.16-.21.32-.83 1.04-1.01 1.25-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.19-.32-.02-.49.14-.65.14-.14.32-.37.48-.56.16-.19.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.72-1.73-.99-2.37-.26-.62-.52-.54-.72-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.68.77.24 1.47.21 2.02.13.62-.09 1.89-.77 2.16-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/>
+    </svg>
+    <span>WhatsApp Us</span>
+  </a>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Qureshi Shawl House</strong> &mdash; The Name of Trust
+      </div>
+      <div class="footer-meta">
+        24/A, Akbar Block, Azam Cloth Market, Lahore &bull; Tel: 042-37650610 &bull; mubashar050@yahoo.com
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
