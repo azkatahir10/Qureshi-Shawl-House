@@ -1,0 +1,192 @@
+{
+  "entities": {
+    "Product": {
+      "title": "Product",
+      "description": "Qureshi Shawl House storefront catalog item with inventory count and weave metadata.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "sku": { "type": "string", "minLength": 2, "maxLength": 40, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "category": {
+          "type": "string",
+          "enum": ["Kashmiri", "Pashmina", "Jamawar", "Plain Shawls", "Specialty Shawls"]
+        },
+        "material": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "price": { "type": "number", "description": "Unit price in PKR." },
+        "compareAtPrice": { "type": "number", "description": "Optional previous price in PKR." },
+        "stock": { "type": "integer", "description": "Available inventory units." },
+        "variants": { "type": "array", "description": "Bounded list of selectable lengths or colorways (max 12)." },
+        "description": { "type": "string", "minLength": 10, "maxLength": 1200 },
+        "careInstructions": { "type": "string", "maxLength": 500 },
+        "dimensions": { "type": "string", "maxLength": 120 },
+        "origin": { "type": "string", "maxLength": 80 },
+        "artworkKey": { "type": "string", "minLength": 2, "maxLength": 40, "pattern": "^[a-z0-9\\-]+$" },
+        "imageUrl": { "type": "string", "maxLength": 500 },
+        "featured": { "type": "boolean" },
+        "active": { "type": "boolean" },
+        "lastStockOrderId": { "type": "string", "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "sku", "title", "category", "material", "price", "stock", "variants", "description", "artworkKey", "featured", "active", "createdAt", "updatedAt"]
+    },
+    "Review": {
+      "title": "Review",
+      "description": "Verified client shawl review without PII.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "authorId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "authorName": { "type": "string", "minLength": 1, "maxLength": 80 },
+        "rating": { "type": "integer", "description": "Star rating from 1 to 5." },
+        "title": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "comment": { "type": "string", "minLength": 5, "maxLength": 800 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["id", "productId", "authorId", "authorName", "rating", "title", "comment", "createdAt"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Strictly private client profile and saved shipping address.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 100 },
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "phone": { "type": "string", "maxLength": 40 },
+        "streetAddress": { "type": "string", "maxLength": 200 },
+        "city": { "type": "string", "maxLength": 100 },
+        "state": { "type": "string", "maxLength": 100 },
+        "postalCode": { "type": "string", "maxLength": 30 },
+        "country": { "type": "string", "maxLength": 80 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "displayName", "email", "updatedAt"]
+    },
+    "WishlistItem": {
+      "title": "WishlistItem",
+      "description": "Client saved shawl bookmark.",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "productId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "price": { "type": "number" },
+        "category": { "type": "string", "maxLength": 60 },
+        "artworkKey": { "type": "string", "maxLength": 40 },
+        "imageUrl": { "type": "string", "maxLength": 500 },
+        "addedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "productId", "title", "price", "category", "artworkKey", "addedAt"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Client shawl order record with itemized snapshot, shipping PII, and fulfillment state.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "orderNumber": { "type": "string", "minLength": 4, "maxLength": 32, "pattern": "^QHS-[A-Z0-9\\-]+$" },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "customerName": { "type": "string", "minLength": 2, "maxLength": 120 },
+        "customerEmail": { "type": "string", "format": "email", "maxLength": 160 },
+        "customerPhone": { "type": "string", "minLength": 5, "maxLength": 40 },
+        "shippingStreet": { "type": "string", "minLength": 3, "maxLength": 200 },
+        "shippingCity": { "type": "string", "minLength": 2, "maxLength": 100 },
+        "shippingState": { "type": "string", "maxLength": 100 },
+        "shippingPostalCode": { "type": "string", "minLength": 2, "maxLength": 30 },
+        "shippingCountry": { "type": "string", "minLength": 2, "maxLength": 80 },
+        "deliveryNotes": { "type": "string", "maxLength": 400 },
+        "paymentMethod": { "type": "string", "enum": ["cod", "bank_transfer"] },
+        "paymentReference": { "type": "string", "maxLength": 80 },
+        "promoCode": { "type": "string", "maxLength": 32 },
+        "items": { "type": "array", "description": "Bounded order line items snapshot (1 to 25 items)." },
+        "subtotal": { "type": "number" },
+        "discount": { "type": "number" },
+        "shippingFee": { "type": "number" },
+        "total": { "type": "number" },
+        "status": {
+          "type": "string",
+          "enum": ["pending", "confirmed", "shipped", "delivered", "cancelled"]
+        },
+        "trackingNumber": { "type": "string", "maxLength": 80 },
+        "adminNote": { "type": "string", "maxLength": 400 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "id",
+        "orderNumber",
+        "userId",
+        "customerName",
+        "customerEmail",
+        "customerPhone",
+        "shippingStreet",
+        "shippingCity",
+        "shippingPostalCode",
+        "shippingCountry",
+        "paymentMethod",
+        "items",
+        "subtotal",
+        "discount",
+        "shippingFee",
+        "total",
+        "status",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "NewsletterSubscriber": {
+      "title": "NewsletterSubscriber",
+      "description": "Email signup for seasonal shawl dispatches (admin read only).",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "format": "email", "maxLength": 160 },
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "userId", "createdAt"]
+    },
+    "AdminRecord": {
+      "title": "AdminRecord",
+      "description": "Trusted admin role assignment document (read-only from client SDK).",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "grantedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["userId", "grantedAt"]
+    }
+  },
+  "firestore": {
+    "/products/{productId}": {
+      "schema": { "$ref": "#/entities/Product" },
+      "description": "Publicly readable shawl catalog; writable only by verified admins."
+    },
+    "/products/{productId}/reviews/{reviewId}": {
+      "schema": { "$ref": "#/entities/Review" },
+      "description": "Publicly readable shawl reviews; creatable by verified users for existing products."
+    },
+    "/users/{userId}/private/{docId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Strictly isolated PII shipping profile accessible only by the owner or admin."
+    },
+    "/users/{userId}/wishlist/{productId}": {
+      "schema": { "$ref": "#/entities/WishlistItem" },
+      "description": "Client saved shawl wishlist bookmarks strictly scoped to the owner."
+    },
+    "/orders/{orderId}": {
+      "schema": { "$ref": "#/entities/Order" },
+      "description": "Real client shawl orders readable only by owner or admin."
+    },
+    "/newsletter/{subscriberId}": {
+      "schema": { "$ref": "#/entities/NewsletterSubscriber" },
+      "description": "Seasonal dispatch signups; admin read only to protect subscriber emails."
+    },
+    "/admins/{userId}": {
+      "schema": { "$ref": "#/entities/AdminRecord" },
+      "description": "Admin role registry; client writes strictly denied."
+    }
+  }
+}

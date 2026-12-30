@@ -1,0 +1,6 @@
+{
+  "name": "QHS — Heritage Textiles & Home Objects",
+  "description": "End-to-end e-commerce storefront for QHS offering small-batch damask table linens, cushions, earthenware ceramics, hand-tufted wool rugs, and botanical home apothecary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

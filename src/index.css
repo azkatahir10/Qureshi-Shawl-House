@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-alabaster: #F6F4EF;
+  --color-linen: #EFECE5;
+  --color-stone: #E6E1D7;
+  --color-rule: #D6CFC1;
+  --color-ink: #1D1B18;
+  --color-umber: #595248;
+  --color-muted: #766E62;
+  --color-madder: #8B2B19;
+  --color-madder-dark: #6E2113;
+  --color-madder-soft: #F3E8E5;
+  --color-sage: #3D5242;
+  --color-sage-soft: #E9EFEA;
+  --color-amber-earth: #8F5A1B;
+  --color-amber-soft: #F5EEE2;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-alabaster);
+  color: var(--color-ink);
+}
+
+.font-display {
+  font-family: var(--font-serif);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Ensure crisp blend of the attached damask logo on alabaster backgrounds */
+.crest-blend {
+  mix-blend-mode: multiply;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F6F4EF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D6CFC1;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8B2B19;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
